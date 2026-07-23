@@ -1,0 +1,16 @@
+# Dependencies and generated builds
+Frontend/node_modules/
+Frontend/dist/
+
+# Local runtime data and uploaded inspection images
+Backend/data/
+uploads/
+
+# Environment secrets and local editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
